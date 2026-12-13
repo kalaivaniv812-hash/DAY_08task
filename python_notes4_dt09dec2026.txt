@@ -1,0 +1,21 @@
+fruits = ("apple", "banana", "cherry", "mango", "orange")
+
+print(fruits[1:4])    
+print(fruits[:2])      
+print(fruits[-2:])     
+print(fruits[::-1])   
+
+
+
+
+Ans:
+
+
+
+('banana', 'cherry', 'mango')
+
+('apple', 'banana')
+
+('mango', 'orange')
+
+('orange', 'mango', 'cherry', 'banana', 'apple')
